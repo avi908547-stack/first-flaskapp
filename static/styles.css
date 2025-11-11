@@ -1,0 +1,296 @@
+p{
+    color:blue;
+    font-size: 20px;
+    margin: 2px;
+    animation: forwards;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    text-emphasis: none;
+            text-align: center;
+}
+h1{
+    color: rgb(33, 19, 232);
+    font-size: 40px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    text-emphasis: none;
+}   
+body{
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    margin: 20px;
+    padding: 20px;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border-radius: 12px;
+}   
+.container{
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 12px;
+    background-color: rgb(54, 54, 54);
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+a{
+    color: yellow;
+    text-decoration: none;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+.button
+{
+    background-color: rgb(33, 19, 232);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+.button:hover
+{
+    background-color: rgb(19, 10, 131);
+}
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(33, 19, 232);
+    color: white;
+    border-radius: 12px;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+nav{
+    margin-bottom: 20px;
+    text-align: center;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;        
+        text-align: center;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;
+
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+}
+section{
+    margin-bottom: 20px;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+section h2{
+    color: rgb(33, 19, 232);
+    font-size: 30px;
+    margin-bottom: 10px;
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-emphasis: none;
+}
+section
+    p{
+        font-size: 18px;
+        line-height: 1.6;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-emphasis: none;
+    }
+    section img{
+        width: 100%;
+        border-radius: 12px;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-emphasis: none;
+    }
+    section .button{
+        margin-top: 10px;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-emphasis: none;
+    }
+    section .button:hover{
+        background-color: rgb(19, 10, 131);
+    }
+        section{
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-emphasis: none;
+        }
+@keyframes forwards {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+@keyframes backwards {
+    from {opacity: 1;}
+    to {opacity: 0;}
+}
+@keyframes pulse
+{
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+@keyframes spin
+{
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+@keyframes bounce
+{
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+@keyframes slide
+{
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+@keyframes fade
+{
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}       
+@keyframes grow
+{
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+@keyframes shrink
+{
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(0);
+    }
+}
+@keyframes wiggle
+{
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(5deg);
+    }
+    75% {
+        transform: rotate(-5deg);
+    }
+}
+@keyframes jiggle
+{
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(5px);
+    }
+    75% {
+        transform: translateX(-5px);
+    }
+}
+@keyframes flash
+{
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+@keyframes pulse
+{
+    0% {
+        transform: scale(1);
+    }   
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+
+}
+@keyframes bounce
+{
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+@keyframes slide        
+{
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}   
